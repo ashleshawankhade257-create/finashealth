@@ -6,8 +6,9 @@ Credit Assistant is a full-stack financial wellness and credit intelligence plat
 
    Documentation: https://drive.google.com/file/d/1_Ru7gusPtCcbZlJqly8Zed_-cBbHrIQ6/view?usp=drivesdk
    
-
-    Website link: https://finashealth.web.app/
+   Video demo link: https://drive.google.com/file/d/1toTt-Hxl8YK17Xyn-V_ixU_6F-2-GZt5/view?usp=drivesdk
+   
+   Website link: https://finashealth.web.app/
    
 ---
 
