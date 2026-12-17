@@ -1,4 +1,19 @@
 # Credit Assistant
+<p align="center">
+  <a href="#features">
+    <img src="https://img.shields.io/badge/Explore-Features-blue?style=for-the-badge&logo=github" alt="Explore Features">
+  </a>
+  <a href="#system-architecture">
+    <img src="https://img.shields.io/badge/View-Architecture-purple?style=for-the-badge" alt="View Architecture">
+  </a>
+  <a href="#installation-and-setup">
+    <img src="https://img.shields.io/badge/Get-Started-success?style=for-the-badge" alt="Get Started">
+  </a>
+</p>
+
+<p align="center">
+  <strong>AI-Powered Credit Health & Financial Wellness Platform for India</strong>
+</p>
 
 ### AI-Powered Credit Health & Financial Wellness Platform for India
 
